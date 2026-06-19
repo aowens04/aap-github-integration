@@ -1,0 +1,4 @@
+- name: Testing GitHub with AAP
+  hosts: all
+  ansible.builtin.debug:
+    msg: "Hello from GitHub to AAP!"
